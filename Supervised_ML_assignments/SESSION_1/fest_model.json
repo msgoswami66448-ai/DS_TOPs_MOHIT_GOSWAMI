@@ -1,6 +1,0 @@
-{
-    "best_column": "hostel_distance_km",
-    "best_threshold": 6.776854359829675,
-    "best_direction": "less",
-    "training_accuracy": 0.6904761904761905
-}
